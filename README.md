@@ -7,7 +7,7 @@ A comprehensive University Machine Learning Project implementing end-to-end data
 
 ---
 
-## 🛠️ Installation & Setup
+## Installation & Setup
 
 1. **Activate your Python environment** (Python 3.10+ recommended):
    ```bash
@@ -25,7 +25,7 @@ A comprehensive University Machine Learning Project implementing end-to-end data
 
 ---
 
-## 🚀 Launching the Unified GUI
+## Launching the Unified GUI
 
 Run the application from the project root using either command:
 
@@ -41,7 +41,7 @@ Once launched, navigate to `http://localhost:8501` in your web browser.
 
 ---
 
-## 📁 System Architecture & Artifacts
+## System Architecture & Artifacts
 
 The system automatically resolves model artifacts from either the central `models/` directory or individual part subfolders:
 
@@ -86,7 +86,7 @@ ML-Project/
 
 ---
 
-## 🔬 Modality Summaries
+## Modality Summaries
 
 ### Part A: Medical Insurance Cost Prediction (Regression)
 - **Dataset:** `insurance.csv` (1,338 samples, continuous target `charges`).
@@ -112,7 +112,7 @@ ML-Project/
 
 ---
 
-## 🎓 Professor Demonstration Walkthrough
+## Professor Demonstration Walkthrough
 
 During your presentation or university defense, follow this step-by-step walkthrough:
 
@@ -123,13 +123,13 @@ During your presentation or university defense, follow this step-by-step walkthr
    - Click the preset button **"Older Smoker (High Risk)"** $\to$ click Calculate. Show that charges spike to ~$38k+, explaining that `smoker` has the largest positive linear coefficient in the regression model.
    - Open the "Preprocessing Inspection" expander to show the 9 scaled and one-hot encoded features.
 4. **Tab 2 (Part B):**
-   - Click the sample button **"🍎 Apple Red 1"** (or upload any fruit image) $\to$ click Classify.
+   - Click the sample button **" Apple Red 1"** (or upload any fruit image) $\to$ click Classify.
    - Show how both supervised models (Logistic Regression & KNN) agree with 99%+ confidence.
    - Contrast supervised predictions with the **K-Means (Unsupervised)** cluster card: explain that K-Means grouped the image into its geometric cluster without ever seeing ground truth labels during training.
    - Open the technical expander to explain how $1,812$ raw features (HOG shape + HSV color) are compressed into $322$ PCA components while preserving $95\%$ of information.
 5. **Tab 3 (Part C):**
-   - Click **"🎁 Winner Prize (Spam)"** $\to$ Classify. Both models flag it as SPAM (LR confidence > 99%).
-   - Click **"🥗 Lunch Meet (Ham)"** $\to$ Classify. Both models flag it as HAM.
+   - Click **" Winner Prize (Spam)"** $\to$ Classify. Both models flag it as SPAM (LR confidence > 99%).
+   - Click **" Lunch Meet (Ham)"** $\to$ Classify. Both models flag it as HAM.
    - Open the "Feature Breakdown" expander to show the table of individual words (`prize`, `claim`, `win`) pushing the probability toward spam vs ham.
 6. **Tab 4 (Overview):**
    - Show the summary comparison table and the academic integrity checklist confirming 70/15/15 stratified splits, zero test data leakage, and fixed random seeds.
